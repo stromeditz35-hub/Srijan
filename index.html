@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Welcome to J.Srijan's world — videos, creativity, photos and more.">
+  <title>J.Srijan | YouTube Creator</title>
+  <style>
+    :root {
+      --bg: #080808;
+      --panel: #141414;
+      --panel2: #1c1a15;
+      --gold: #e8c56b;
+      --gold2: #bd923c;
+      --text: #f7f4ec;
+      --muted: #bcb6a9;
+      --line: #40341c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: Arial, Helvetica, sans-serif; line-height: 1.65;
+    }
+    a { color: inherit; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; padding: 15px 5%;
+      background: rgba(8,8,8,.96); border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+    .logo { color: var(--gold); font-weight: 900; letter-spacing: 1.5px; font-size: 22px; }
+    nav { display: flex; flex-wrap: wrap; gap: 15px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+    nav a:hover, nav a:focus { color: var(--gold); }
+    .hero {
+      min-height: 470px; padding: 85px 20px; display: grid; place-items: center;
+      text-align: center; background:
+      radial-gradient(ellipse at 50% 0%, #4b3716 0%, transparent 58%),
+      linear-gradient(180deg, #17130c, var(--bg));
+    }
+    .hero-inner { max-width: 760px; }
+    .eyebrow {
+      display: inline-block; border: 1px solid var(--gold2); color: var(--gold);
+      background: #19140a; border-radius: 999px; padding: 5px 14px;
+      font-size: 12px; letter-spacing: 2px; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(42px, 9vw, 76px); line-height: 1.12; letter-spacing: -1.5px; margin-bottom: 15px; }
+    .gold { color: var(--gold); }
+    .hero p { color: var(--muted); font-size: 17px; margin: 0 auto 23px; max-width: 570px; }
+    .btn {
+      display: inline-block; margin: 5px; padding: 11px 19px; border-radius: 8px;
+      text-decoration: none; font-weight: 700; background: var(--gold); color: #171107;
+      border: 1px solid var(--gold); transition: transform .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); background: #f4d98f; }
+    .btn-outline { background: transparent; color: var(--gold); }
+    .btn-outline:hover { background: #211a0c; }
+    section { max-width: 1100px; margin: auto; padding: 62px 6%; }
+    .section-title { text-align: center; font-size: clamp(27px, 5vw, 36px); margin-bottom: 9px; }
+    .section-desc { text-align: center; color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
+    .about-card, .contact-card {
+      padding: 28px; border: 1px solid var(--line); border-radius: 16px;
+      background: linear-gradient(135deg, var(--panel2), var(--panel));
+      text-align: center;
+    }
+    .about-card p { color: #ded8cb; }
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .photo-card { overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+    .photo-card img { display: block; width: 100%; height: 205px; object-fit: cover; }
+    .caption { padding: 9px 12px; color: var(--muted); font-size: 13px; text-align: center; }
+    .video-card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: 14px; padding: 22px; text-align: center;
+    }
+    .video-icon {
+      width: 76px; height: 76px; border-radius: 50%; margin: 0 auto 15px;
+      display: grid; place-items: center; color: var(--gold); font-size: 34px;
+      border: 1px solid var(--gold2); background: #211a0c;
+    }
+    .video-card p, .contact-card p { color: var(--muted); margin: 8px auto 16px; }
+    .social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+    footer { border-top: 1px solid var(--line); text-align: center; padding: 24px 15px; color: var(--muted); font-size: 13px; }
+    footer span { color: var(--gold); }
+    @media (max-width: 650px) {
+      header { justify-content: center; padding: 12px; }
+      nav { justify-content: center; gap: 10px 13px; }
+      .hero { min-height: 400px; padding: 65px 18px; }
+      .hero p { font-size: 16px; }
+      section { padding: 46px 17px; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .photo-card img { height: 160px; }
+      .about-card, .contact-card { padding: 23px 16px; }
+    }
+    @media (max-width: 360px) {
+      .gallery { grid-template-columns: 1fr; }
+      .photo-card img { height: 210px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home" style="text-decoration:none">J.SRIJAN<span class="gold">✦</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+      <a href="#social">Social Media</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="max-width:none">
+      <div class="hero-inner">
+        <div class="eyebrow">WELCOME TO MY WEBSITE</div>
+        <h1>Welcome to <span class="gold">my world!</span></h1>
+        <p>I'm J.Srijan — a creator sharing videos, ideas and moments. Explore my website and visit my YouTube channel.</p>
+        <a class="btn" href="https://www.youtube.com/@StromEditz-195" target="_blank" rel="noopener noreferrer">▶ Visit My YouTube</a>
+        <a class="btn btn-outline" href="#gallery">Explore Gallery</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About <span class="gold">Me</span></h2>
+      <p class="section-desc">A little introduction to my world.</p>
+      <div class="about-card">
+        <p>Hi! I'm J.Srijan. Welcome to my personal creator website. This is a place to discover my videos, photos and creative interests. I'm excited to learn, create and share new things. Thank you for visiting!</p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 class="section-title">Photo <span class="gold">Gallery</span></h2>
+      <p class="section-desc">A collection of inspiration, technology and memorable views.</p>
+      <div class="gallery">
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Scenic landscape" loading="lazy">
+          <div class="caption">Nature</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=80" alt="Night sky" loading="lazy">
+          <div class="caption">Night Sky</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=80" alt="Mountain lake" loading="lazy">
+          <div class="caption">Adventure</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="Technology circuit board" loading="lazy">
+          <div class="caption">Technology</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="Coding workspace" loading="lazy">
+          <div class="caption">Creativity</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80" alt="Gaming setup" loading="lazy">
+          <div class="caption">Gaming</div>
+        </div>
+      </div>
+      <p class="section-desc" style="margin-top:16px;margin-bottom:0">These are sample images. Replace them with your own photos whenever you're ready.</p>
+    </section>
+
+    <section id="videos">
+      <h2 class="section-title">My <span class="gold">YouTube Videos</span></h2>
+      <p class="section-desc">Watch my videos and explore my channel.</p>
+      <div class="video-card">
+        <div class="video-icon" aria-hidden="true">▶</div>
+        <h3>Watch on YouTube</h3>
+        <p>Visit my channel to see my latest uploads and videos. You can add individual video embeds here later.</p>
+        <a class="btn" href="https://www.youtube.com/@StromEditz-195" target="_blank" rel="noopener noreferrer">Open My Channel ↗</a>
+        <a class="btn btn-outline" href="https://www.youtube.com/@StromEditz-195/videos" target="_blank" rel="noopener noreferrer">See All Videos</a>
+      </div>
+    </section>
+
+    <section id="social">
+      <div class="contact-card">
+        <h2 class="section-title">Let's <span class="gold">Connect</span></h2>
+        <p>Thanks for visiting J.Srijan's website. Follow my creator journey on YouTube!</p>
+        <div class="social-links">
+          <a class="btn" href="https://www.youtube.com/@StromEditz-195" target="_blank" rel="noopener noreferrer">▶ YouTube Channel</a>
+        </div>
+        <p style="font-size:13px;margin-top:18px">Other social links can be added when you provide your profile URLs.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with <span>♥</span> by J.Srijan</p>
+    <p>© <span id="year"></span> J.Srijan. All rights reserved.</p>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
